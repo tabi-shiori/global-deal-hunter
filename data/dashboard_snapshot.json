@@ -1,6 +1,6 @@
 {
   "space_name": "GLOBAL DEAL HUNTER｜全球羊毛情报中心",
-  "generated_at": "2027-01-01 23:27 UTC",
+  "generated_at": "2027-01-02 05:11 UTC",
   "schedule_interval_hours": 2,
   "config": {},
   "kpis": {
@@ -39,7 +39,7 @@
           "canonical_url": "https://aws.amazon.com/free",
           "source_info": "AWS Free Tier 官网及 2026年9月新政解析报告",
           "source_url": "https://shattered.io/aws-free-tier-vs-azure-google-oracle-free-tiers-2026/",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "重要提醒：开户时千万不要误点成「Paid Plan」，否则超出免费额度会按量计费；6 个月到期若不转付费计划，账户内数据会随关闭停机，请提前做好备份。",
@@ -69,7 +69,7 @@
           "canonical_url": "https://binance.com/en/square/post/387744957418567",
           "source_info": "Binance News / PANews 快讯（2026-11-13）",
           "source_url": "https://www.binance.com/en/square/post/387744957418567",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "待核实",
           "http_status": 202,
           "risk_warning": "【高危防骗预警｜待核实】当前正式测试网尚未开放！X（推特）和搜索引擎上出现的任何“Flop Labs Claim / 预售 / 主网授权链接”100%为盗币钓鱼网站，切勿签名！",
@@ -99,7 +99,7 @@
           "canonical_url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos",
           "source_info": "Cloudflare Official Blog RSS",
           "source_url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "待核实",
           "http_status": 200,
           "risk_warning": "由官方博客 RSS 自动提取，具体免费配额边界请以产品 Pricing 页面为准。",
@@ -136,7 +136,7 @@
           "canonical_url": "https://education.github.com/pack",
           "source_info": "GitHub Education 官方网站",
           "source_url": "https://education.github.com/pack",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "注意：DigitalOcean $200 赠金已于 2026年8月1日正式退出 GitHub 学生包，切勿轻信旧教程购买代认证账号（极易封号且违反 GitHub ToS）。",
@@ -166,7 +166,7 @@
           "canonical_url": "https://oracle.com/cloud/free",
           "source_info": "Oracle Cloud Free Tier 官方页面（HTTP 200 实测在线）",
           "source_url": "https://www.oracle.com/cloud/free/",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "两大风控与回收规则：① 注册风控极严（号称“玄学ABC报错”），切勿使用虚拟卡或代理 IP 反复重试；② 免费版实例若长期 CPU/内存/网络使用率过低（闲置），会被甲骨文系统停机回收（升级为 Pay-As-You-Go 并严格卡在免费配额内可防闲置回收，但需设好预算告警防超支）。",
@@ -196,7 +196,7 @@
           "canonical_url": "https://aws.amazon.com/free",
           "source_info": "AWS Free Tier 官网及 2026年9月新政解析报告",
           "source_url": "https://shattered.io/aws-free-tier-vs-azure-google-oracle-free-tiers-2026/",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "重要提醒：开户时千万不要误点成「Paid Plan」，否则超出免费额度会按量计费；6 个月到期若不转付费计划，账户内数据会随关闭停机，请提前做好备份。",
@@ -226,7 +226,7 @@
           "canonical_url": "https://cloudflare.com/plans/developer-platform-pricing",
           "source_info": "Cloudflare 官方开发者平台定价页",
           "source_url": "https://www.cloudflare.com/plans/developer-platform-pricing/",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "勿使用 Workers 搭建违反服务条款的代理隧道节点，易导致子域受限或账号封禁；R2 绑卡后请勿存放被恶意刷 Class A/B 读写请求的文件。",
@@ -256,7 +256,7 @@
           "canonical_url": "https://aistudio.google.com",
           "source_info": "Google AI for Developers 官方文档",
           "source_url": "https://ai.google.dev/pricing",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "隐私提示：非付费（Free Tier）API 提交的 Prompt 与输出在部分地区可能被 Google 用于改进模型，切勿传入商业机密、私钥或个人敏感隐私数据。",
@@ -286,7 +286,7 @@
           "canonical_url": "https://suno.com/pricing",
           "source_info": "Suno 官方定价页（2026年11月核验）",
           "source_url": "https://suno.com/pricing",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "两大隐藏限制：① 自 2026年9月3日起免费版严格限制音频文件总下载次数（约7次封顶），且不支持满血 v6/v6-wild；② 免费期生成的音乐严禁商用变现，事后补开会员亦不可追溯商用授权。",
@@ -316,7 +316,7 @@
           "canonical_url": "https://schwab.com/referral",
           "source_info": "Charles Schwab 官方 Referral 条款页（2026-11-14 直接抓取核验）",
           "source_url": "https://www.schwab.com/referral",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "三大极易踩坑点：① 官方小字明确仅限美国居民（Schwab International 国际版客户常被拒发奖金）；② 资金转入 Investor Checking 支票户无效，必须入券商户；③ 1 年内提现导致净入金跌破档位会被追回奖金，且奖金计入 1099-INT 应税利息。",
@@ -346,7 +346,7 @@
           "canonical_url": "https://ether.fi/cashback",
           "source_info": "ether.fi 官方 Cashback 条款页面（2026-11-14 直接核验）",
           "source_url": "https://www.ether.fi/cashback",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 429,
           "risk_warning": "隐藏门槛拆解：虽然标题宣传“最高 30% 订阅返现”，但官方 FAQ 明确 Luxe ($199/年) 订阅返现为 10% 且每月封顶 $10（全年最多拿回 $120，光靠订阅返现无法覆盖 $199 年费！），普通用户强烈建议只用 $0 年费 Core 卡拿 3% 基础返现。",
@@ -376,7 +376,7 @@
           "canonical_url": "https://interactivebrokers.com/en/trading/referral-member-to-member.php",
           "source_info": "Interactive Brokers 官网 Referral Member 页面（2026-11-14 直接抓取核验）",
           "source_url": "https://www.interactivebrokers.com/en/trading/referral-member-to-member.php",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "地区合规红线：官方页面明确列出中国大陆及日本、西班牙等地居民不享有推荐股票奖励，且同家庭住址亲属互推无效，切勿违规操作。",
@@ -406,7 +406,7 @@
           "canonical_url": "https://perplexity.ai",
           "source_info": "Perplexity 官方订阅中心与教育计划说明",
           "source_url": "https://www.perplexity.ai/",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 403,
           "risk_warning": "避坑提示：经 2026年11月实测，市面上大量第三方 Coupon 网站宣称的“Perplexity 6折通用码”均已失效，请勿在非官方渠道购买黑卡代充账号。",
@@ -436,7 +436,7 @@
           "canonical_url": "https://okx.com",
           "source_info": "OKX Europe MiCA 产品说明及 2026年10月欧洲加密卡横评报告",
           "source_url": "https://www.mmerge.io/blog/best-crypto-cards-in-the-market",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "非欧洲居民无法申请，切勿使用伪造地址证明（触发风控会冻结账户资金）；务必看清只有 USDG 消费才有返现。",
@@ -466,7 +466,7 @@
           "canonical_url": "https://binance.com/en/launchpool",
           "source_info": "Binance 官方 Launchpool 与 HODLer Airdrops 中心",
           "source_url": "https://www.binance.com/en/support/faq/detail/78006ff26d5e4362a4f5c82d3f449f1f",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 202,
           "risk_warning": "市场波动风险：裸持 BNB 面临币价下跌吞噬空投收益风险（稳健用户可改用 FDUSD 池或合约套保对冲，但需留意资金费率与稳定币脱锚风险）。",
@@ -496,7 +496,7 @@
           "canonical_url": "https://midjourney.com",
           "source_info": "Midjourney 官方文档 Free GPU Hours 规则",
           "source_url": "https://docs.midjourney.com/",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 403,
           "risk_warning": "并非纯零撸：无订阅账号无法直接兑换算力，且赠送的 Bonus Fast Hours 30 天过期作废，适合本身就在用 $10 基础版、算力不够用的重度创作者。",
@@ -526,7 +526,7 @@
           "canonical_url": "https://bybit.com/en/trade/spot/token-splash",
           "source_info": "Bybit 官方 Token Splash 活动大厅",
           "source_url": "https://www.bybit.com/en/trade/spot/token-splash",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "多号风控极严：同 IP、同设备指纹或链上内部互转归集资金会直接触发女巫风控取消奖励资格；新币开盘剧烈波动，建议快进快出控制磨损。",
@@ -556,7 +556,7 @@
           "canonical_url": "https://binance.com/en/square/post/387744957418567",
           "source_info": "Binance News / PANews 快讯（2026-11-13）",
           "source_url": "https://www.binance.com/en/square/post/387744957418567",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "待核实",
           "http_status": 202,
           "risk_warning": "【高危防骗预警｜待核实】当前正式测试网尚未开放！X（推特）和搜索引擎上出现的任何“Flop Labs Claim / 预售 / 主网授权链接”100%为盗币钓鱼网站，切勿签名！",
@@ -593,7 +593,7 @@
           "canonical_url": "https://education.github.com/pack",
           "source_info": "GitHub Education 官方网站",
           "source_url": "https://education.github.com/pack",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "注意：DigitalOcean $200 赠金已于 2026年8月1日正式退出 GitHub 学生包，切勿轻信旧教程购买代认证账号（极易封号且违反 GitHub ToS）。",
@@ -623,7 +623,7 @@
           "canonical_url": "https://aistudio.google.com",
           "source_info": "Google AI for Developers 官方文档",
           "source_url": "https://ai.google.dev/pricing",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "隐私提示：非付费（Free Tier）API 提交的 Prompt 与输出在部分地区可能被 Google 用于改进模型，切勿传入商业机密、私钥或个人敏感隐私数据。",
@@ -653,7 +653,7 @@
           "canonical_url": "https://suno.com/pricing",
           "source_info": "Suno 官方定价页（2026年11月核验）",
           "source_url": "https://suno.com/pricing",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "两大隐藏限制：① 自 2026年9月3日起免费版严格限制音频文件总下载次数（约7次封顶），且不支持满血 v6/v6-wild；② 免费期生成的音乐严禁商用变现，事后补开会员亦不可追溯商用授权。",
@@ -683,7 +683,7 @@
           "canonical_url": "https://perplexity.ai",
           "source_info": "Perplexity 官方订阅中心与教育计划说明",
           "source_url": "https://www.perplexity.ai/",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 403,
           "risk_warning": "避坑提示：经 2026年11月实测，市面上大量第三方 Coupon 网站宣称的“Perplexity 6折通用码”均已失效，请勿在非官方渠道购买黑卡代充账号。",
@@ -713,7 +713,7 @@
           "canonical_url": "https://midjourney.com",
           "source_info": "Midjourney 官方文档 Free GPU Hours 规则",
           "source_url": "https://docs.midjourney.com/",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 403,
           "risk_warning": "并非纯零撸：无订阅账号无法直接兑换算力，且赠送的 Bonus Fast Hours 30 天过期作废，适合本身就在用 $10 基础版、算力不够用的重度创作者。",
@@ -750,7 +750,7 @@
           "canonical_url": "https://binance.com/en/launchpool",
           "source_info": "Binance 官方 Launchpool 与 HODLer Airdrops 中心",
           "source_url": "https://www.binance.com/en/support/faq/detail/78006ff26d5e4362a4f5c82d3f449f1f",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 202,
           "risk_warning": "市场波动风险：裸持 BNB 面临币价下跌吞噬空投收益风险（稳健用户可改用 FDUSD 池或合约套保对冲，但需留意资金费率与稳定币脱锚风险）。",
@@ -780,7 +780,7 @@
           "canonical_url": "https://binance.com/en/square/post/387744957418567",
           "source_info": "Binance News / PANews 快讯（2026-11-13）",
           "source_url": "https://www.binance.com/en/square/post/387744957418567",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "待核实",
           "http_status": 202,
           "risk_warning": "【高危防骗预警｜待核实】当前正式测试网尚未开放！X（推特）和搜索引擎上出现的任何“Flop Labs Claim / 预售 / 主网授权链接”100%为盗币钓鱼网站，切勿签名！",
@@ -810,7 +810,7 @@
           "canonical_url": "https://bybit.com/en/trade/spot/token-splash",
           "source_info": "Bybit 官方 Token Splash 活动大厅",
           "source_url": "https://www.bybit.com/en/trade/spot/token-splash",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "多号风控极严：同 IP、同设备指纹或链上内部互转归集资金会直接触发女巫风控取消奖励资格；新币开盘剧烈波动，建议快进快出控制磨损。",
@@ -840,7 +840,7 @@
           "canonical_url": "https://hyperliquid.xyz",
           "source_info": "Hyperliquid 官方文档及 2026年11月链上追踪报告",
           "source_url": "https://airdrops.io/blog/best-crypto-airdrops/",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "待核实",
           "http_status": 200,
           "risk_warning": "【待核实提示】虽然 38.888% 代币池真实存在，但官方从未承诺固定比例的刷量返币！合约杠杆交易伴随爆仓归零风险，严禁纯为博空投刷手续费。",
@@ -877,7 +877,7 @@
           "canonical_url": "https://schwab.com/referral",
           "source_info": "Charles Schwab 官方 Referral 条款页（2026-11-14 直接抓取核验）",
           "source_url": "https://www.schwab.com/referral",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "三大极易踩坑点：① 官方小字明确仅限美国居民（Schwab International 国际版客户常被拒发奖金）；② 资金转入 Investor Checking 支票户无效，必须入券商户；③ 1 年内提现导致净入金跌破档位会被追回奖金，且奖金计入 1099-INT 应税利息。",
@@ -907,7 +907,7 @@
           "canonical_url": "https://ether.fi/cashback",
           "source_info": "ether.fi 官方 Cashback 条款页面（2026-11-14 直接核验）",
           "source_url": "https://www.ether.fi/cashback",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 429,
           "risk_warning": "隐藏门槛拆解：虽然标题宣传“最高 30% 订阅返现”，但官方 FAQ 明确 Luxe ($199/年) 订阅返现为 10% 且每月封顶 $10（全年最多拿回 $120，光靠订阅返现无法覆盖 $199 年费！），普通用户强烈建议只用 $0 年费 Core 卡拿 3% 基础返现。",
@@ -937,7 +937,7 @@
           "canonical_url": "https://interactivebrokers.com/en/trading/referral-member-to-member.php",
           "source_info": "Interactive Brokers 官网 Referral Member 页面（2026-11-14 直接抓取核验）",
           "source_url": "https://www.interactivebrokers.com/en/trading/referral-member-to-member.php",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "地区合规红线：官方页面明确列出中国大陆及日本、西班牙等地居民不享有推荐股票奖励，且同家庭住址亲属互推无效，切勿违规操作。",
@@ -967,7 +967,7 @@
           "canonical_url": "https://okx.com",
           "source_info": "OKX Europe MiCA 产品说明及 2026年10月欧洲加密卡横评报告",
           "source_url": "https://www.mmerge.io/blog/best-crypto-cards-in-the-market",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "非欧洲居民无法申请，切勿使用伪造地址证明（触发风控会冻结账户资金）；务必看清只有 USDG 消费才有返现。",
@@ -997,7 +997,7 @@
           "canonical_url": "https://wise.com",
           "source_info": "Wise 官方网站及邀请计划条款",
           "source_url": "https://wise.com/",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "同币种转账（不涉及换汇）通常不适用换汇免单券；Wise 对频繁快进快出、加密货币交易所关联入账风控较严，请保持合规自用。",
@@ -1027,7 +1027,7 @@
           "canonical_url": "https://redotpay.com/card",
           "source_info": "RedotPay 官方网站",
           "source_url": "https://www.redotpay.com/card",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 403,
           "risk_warning": "典型“倒贴反撸”提醒：注册送的 $5 不可提现且 30 天过期，而开虚拟卡需花 $8–$10，且每笔交易有 1% 交易费 + 非本币 1.2% 换汇费（合计约 2.2% 损耗），仅适合刚需需要稳定海外 U 卡的用户，纯薅羊毛党请跳过！",
@@ -1064,7 +1064,7 @@
           "canonical_url": "https://oracle.com/cloud/free",
           "source_info": "Oracle Cloud Free Tier 官方页面（HTTP 200 实测在线）",
           "source_url": "https://www.oracle.com/cloud/free/",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "两大风控与回收规则：① 注册风控极严（号称“玄学ABC报错”），切勿使用虚拟卡或代理 IP 反复重试；② 免费版实例若长期 CPU/内存/网络使用率过低（闲置），会被甲骨文系统停机回收（升级为 Pay-As-You-Go 并严格卡在免费配额内可防闲置回收，但需设好预算告警防超支）。",
@@ -1094,7 +1094,7 @@
           "canonical_url": "https://aws.amazon.com/free",
           "source_info": "AWS Free Tier 官网及 2026年9月新政解析报告",
           "source_url": "https://shattered.io/aws-free-tier-vs-azure-google-oracle-free-tiers-2026/",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "重要提醒：开户时千万不要误点成「Paid Plan」，否则超出免费额度会按量计费；6 个月到期若不转付费计划，账户内数据会随关闭停机，请提前做好备份。",
@@ -1124,7 +1124,7 @@
           "canonical_url": "https://cloudflare.com/plans/developer-platform-pricing",
           "source_info": "Cloudflare 官方开发者平台定价页",
           "source_url": "https://www.cloudflare.com/plans/developer-platform-pricing/",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "已核实",
           "http_status": 200,
           "risk_warning": "勿使用 Workers 搭建违反服务条款的代理隧道节点，易导致子域受限或账号封禁；R2 绑卡后请勿存放被恶意刷 Class A/B 读写请求的文件。",
@@ -1154,7 +1154,7 @@
           "canonical_url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos",
           "source_info": "Cloudflare Official Blog RSS",
           "source_url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-          "last_verified_at": "2027-01-01 23:27 UTC",
+          "last_verified_at": "2027-01-02 05:11 UTC",
           "verification_status": "待核实",
           "http_status": 200,
           "risk_warning": "由官方博客 RSS 自动提取，具体免费配额边界请以产品 Pricing 页面为准。",
@@ -1205,7 +1205,7 @@
           "is_today_featured": 1,
           "discovered_at": "2026-11-14",
           "updated_at": "2027-01-01 01:14 UTC",
-          "days_left": -1
+          "days_left": -2
         },
         {
           "id": 12,
@@ -1235,7 +1235,7 @@
           "is_today_featured": 1,
           "discovered_at": "2026-11-14",
           "updated_at": "2027-01-01 01:14 UTC",
-          "days_left": -1
+          "days_left": -2
         },
         {
           "id": 19,
@@ -1265,7 +1265,7 @@
           "is_today_featured": 0,
           "discovered_at": "2026-11-14",
           "updated_at": "2027-01-01 01:14 UTC",
-          "days_left": -1
+          "days_left": -2
         },
         {
           "id": 16,
@@ -1295,7 +1295,7 @@
           "is_today_featured": 0,
           "discovered_at": "2026-11-14",
           "updated_at": "2027-01-01 01:14 UTC",
-          "days_left": -1
+          "days_left": -2
         },
         {
           "id": 25,
@@ -1325,7 +1325,7 @@
           "is_today_featured": 1,
           "discovered_at": "2026-11-14",
           "updated_at": "2026-12-07 03:03 UTC",
-          "days_left": -26
+          "days_left": -27
         },
         {
           "id": 27,
@@ -1355,7 +1355,7 @@
           "is_today_featured": 0,
           "discovered_at": "2026-11-14",
           "updated_at": "2026-12-01 10:27 UTC",
-          "days_left": -32
+          "days_left": -33
         },
         {
           "id": 29,
@@ -1385,7 +1385,7 @@
           "is_today_featured": 1,
           "discovered_at": "2026-11-14",
           "updated_at": "2026-12-01 10:27 UTC",
-          "days_left": -32
+          "days_left": -33
         },
         {
           "id": 8,
@@ -1415,7 +1415,7 @@
           "is_today_featured": 1,
           "discovered_at": "2026-11-14",
           "updated_at": "2026-11-27 07:11 UTC",
-          "days_left": -36
+          "days_left": -37
         },
         {
           "id": 26,
@@ -1445,7 +1445,7 @@
           "is_today_featured": 1,
           "discovered_at": "2026-11-14",
           "updated_at": "2026-11-21 03:00 UTC",
-          "days_left": -42
+          "days_left": -43
         },
         {
           "id": 28,
@@ -1475,7 +1475,7 @@
           "is_today_featured": 1,
           "discovered_at": "2026-11-14",
           "updated_at": "2026-11-20 02:59 UTC",
-          "days_left": -43
+          "days_left": -44
         },
         {
           "id": 23,
@@ -1505,7 +1505,7 @@
           "is_today_featured": 1,
           "discovered_at": "2026-11-14",
           "updated_at": "2026-11-17 00:00 UTC",
-          "days_left": -46
+          "days_left": -47
         },
         {
           "id": 33,
@@ -1535,7 +1535,7 @@
           "is_today_featured": 0,
           "discovered_at": "2026-11-14",
           "updated_at": "2026-11-14 04:11 UTC",
-          "days_left": -50
+          "days_left": -51
         },
         {
           "id": 31,
@@ -1565,7 +1565,7 @@
           "is_today_featured": 0,
           "discovered_at": "2026-11-14",
           "updated_at": "2026-11-14 04:11 UTC",
-          "days_left": -62
+          "days_left": -63
         },
         {
           "id": 32,
@@ -1595,7 +1595,7 @@
           "is_today_featured": 0,
           "discovered_at": "2026-11-14",
           "updated_at": "2026-11-14 04:11 UTC",
-          "days_left": -154
+          "days_left": -155
         }
       ]
     }
@@ -1621,7 +1621,7 @@
       "canonical_url": "https://roamless.com",
       "source_info": "Roamless 官方帮助中心奖励说明（2026年9月更新）",
       "source_url": "https://help.roamless.com/en/articles/12289892-what-type-of-rewards-can-i-get",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 200,
       "risk_warning": "不同国家每 GB 单价不同，偏远高资费国家赠金可抵扣的流量会少于 500MB；刷视频前请关闭后台自动更新以防瞬间耗尽。",
@@ -1653,7 +1653,7 @@
       "canonical_url": "https://education.github.com/pack",
       "source_info": "GitHub Education 官方网站",
       "source_url": "https://education.github.com/pack",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 200,
       "risk_warning": "注意：DigitalOcean $200 赠金已于 2026年8月1日正式退出 GitHub 学生包，切勿轻信旧教程购买代认证账号（极易封号且违反 GitHub ToS）。",
@@ -1683,7 +1683,7 @@
       "canonical_url": "https://oracle.com/cloud/free",
       "source_info": "Oracle Cloud Free Tier 官方页面（HTTP 200 实测在线）",
       "source_url": "https://www.oracle.com/cloud/free/",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 200,
       "risk_warning": "两大风控与回收规则：① 注册风控极严（号称“玄学ABC报错”），切勿使用虚拟卡或代理 IP 反复重试；② 免费版实例若长期 CPU/内存/网络使用率过低（闲置），会被甲骨文系统停机回收（升级为 Pay-As-You-Go 并严格卡在免费配额内可防闲置回收，但需设好预算告警防超支）。",
@@ -1713,7 +1713,7 @@
       "canonical_url": "https://aws.amazon.com/free",
       "source_info": "AWS Free Tier 官网及 2026年9月新政解析报告",
       "source_url": "https://shattered.io/aws-free-tier-vs-azure-google-oracle-free-tiers-2026/",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 200,
       "risk_warning": "重要提醒：开户时千万不要误点成「Paid Plan」，否则超出免费额度会按量计费；6 个月到期若不转付费计划，账户内数据会随关闭停机，请提前做好备份。",
@@ -1743,7 +1743,7 @@
       "canonical_url": "https://cloudflare.com/plans/developer-platform-pricing",
       "source_info": "Cloudflare 官方开发者平台定价页",
       "source_url": "https://www.cloudflare.com/plans/developer-platform-pricing/",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 200,
       "risk_warning": "勿使用 Workers 搭建违反服务条款的代理隧道节点，易导致子域受限或账号封禁；R2 绑卡后请勿存放被恶意刷 Class A/B 读写请求的文件。",
@@ -1773,7 +1773,7 @@
       "canonical_url": "https://aistudio.google.com",
       "source_info": "Google AI for Developers 官方文档",
       "source_url": "https://ai.google.dev/pricing",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 200,
       "risk_warning": "隐私提示：非付费（Free Tier）API 提交的 Prompt 与输出在部分地区可能被 Google 用于改进模型，切勿传入商业机密、私钥或个人敏感隐私数据。",
@@ -1803,7 +1803,7 @@
       "canonical_url": "https://suno.com/pricing",
       "source_info": "Suno 官方定价页（2026年11月核验）",
       "source_url": "https://suno.com/pricing",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 200,
       "risk_warning": "两大隐藏限制：① 自 2026年9月3日起免费版严格限制音频文件总下载次数（约7次封顶），且不支持满血 v6/v6-wild；② 免费期生成的音乐严禁商用变现，事后补开会员亦不可追溯商用授权。",
@@ -1833,7 +1833,7 @@
       "canonical_url": "https://schwab.com/referral",
       "source_info": "Charles Schwab 官方 Referral 条款页（2026-11-14 直接抓取核验）",
       "source_url": "https://www.schwab.com/referral",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 200,
       "risk_warning": "三大极易踩坑点：① 官方小字明确仅限美国居民（Schwab International 国际版客户常被拒发奖金）；② 资金转入 Investor Checking 支票户无效，必须入券商户；③ 1 年内提现导致净入金跌破档位会被追回奖金，且奖金计入 1099-INT 应税利息。",
@@ -1863,7 +1863,7 @@
       "canonical_url": "https://ether.fi/cashback",
       "source_info": "ether.fi 官方 Cashback 条款页面（2026-11-14 直接核验）",
       "source_url": "https://www.ether.fi/cashback",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 429,
       "risk_warning": "隐藏门槛拆解：虽然标题宣传“最高 30% 订阅返现”，但官方 FAQ 明确 Luxe ($199/年) 订阅返现为 10% 且每月封顶 $10（全年最多拿回 $120，光靠订阅返现无法覆盖 $199 年费！），普通用户强烈建议只用 $0 年费 Core 卡拿 3% 基础返现。",
@@ -1893,7 +1893,7 @@
       "canonical_url": "https://interactivebrokers.com/en/trading/referral-member-to-member.php",
       "source_info": "Interactive Brokers 官网 Referral Member 页面（2026-11-14 直接抓取核验）",
       "source_url": "https://www.interactivebrokers.com/en/trading/referral-member-to-member.php",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 200,
       "risk_warning": "地区合规红线：官方页面明确列出中国大陆及日本、西班牙等地居民不享有推荐股票奖励，且同家庭住址亲属互推无效，切勿违规操作。",
@@ -1923,7 +1923,7 @@
       "canonical_url": "https://perplexity.ai",
       "source_info": "Perplexity 官方订阅中心与教育计划说明",
       "source_url": "https://www.perplexity.ai/",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 403,
       "risk_warning": "避坑提示：经 2026年11月实测，市面上大量第三方 Coupon 网站宣称的“Perplexity 6折通用码”均已失效，请勿在非官方渠道购买黑卡代充账号。",
@@ -1953,7 +1953,7 @@
       "canonical_url": "https://okx.com",
       "source_info": "OKX Europe MiCA 产品说明及 2026年10月欧洲加密卡横评报告",
       "source_url": "https://www.mmerge.io/blog/best-crypto-cards-in-the-market",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 200,
       "risk_warning": "非欧洲居民无法申请，切勿使用伪造地址证明（触发风控会冻结账户资金）；务必看清只有 USDG 消费才有返现。",
@@ -1983,7 +1983,7 @@
       "canonical_url": "https://binance.com/en/launchpool",
       "source_info": "Binance 官方 Launchpool 与 HODLer Airdrops 中心",
       "source_url": "https://www.binance.com/en/support/faq/detail/78006ff26d5e4362a4f5c82d3f449f1f",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 202,
       "risk_warning": "市场波动风险：裸持 BNB 面临币价下跌吞噬空投收益风险（稳健用户可改用 FDUSD 池或合约套保对冲，但需留意资金费率与稳定币脱锚风险）。",
@@ -2013,7 +2013,7 @@
       "canonical_url": "https://midjourney.com",
       "source_info": "Midjourney 官方文档 Free GPU Hours 规则",
       "source_url": "https://docs.midjourney.com/",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 403,
       "risk_warning": "并非纯零撸：无订阅账号无法直接兑换算力，且赠送的 Bonus Fast Hours 30 天过期作废，适合本身就在用 $10 基础版、算力不够用的重度创作者。",
@@ -2043,7 +2043,7 @@
       "canonical_url": "https://binance.com/en/square/post/387744957418567",
       "source_info": "Binance News / PANews 快讯（2026-11-13）",
       "source_url": "https://www.binance.com/en/square/post/387744957418567",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "待核实",
       "http_status": 202,
       "risk_warning": "【高危防骗预警｜待核实】当前正式测试网尚未开放！X（推特）和搜索引擎上出现的任何“Flop Labs Claim / 预售 / 主网授权链接”100%为盗币钓鱼网站，切勿签名！",
@@ -2073,7 +2073,7 @@
       "canonical_url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos",
       "source_info": "Cloudflare Official Blog RSS",
       "source_url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "待核实",
       "http_status": 200,
       "risk_warning": "由官方博客 RSS 自动提取，具体免费配额边界请以产品 Pricing 页面为准。",
@@ -2103,7 +2103,7 @@
       "canonical_url": "https://roamless.com",
       "source_info": "Roamless 官方帮助中心奖励说明（2026年9月更新）",
       "source_url": "https://help.roamless.com/en/articles/12289892-what-type-of-rewards-can-i-get",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 200,
       "risk_warning": "不同国家每 GB 单价不同，偏远高资费国家赠金可抵扣的流量会少于 500MB；刷视频前请关闭后台自动更新以防瞬间耗尽。",
@@ -2133,7 +2133,7 @@
       "canonical_url": "https://bybit.com/en/trade/spot/token-splash",
       "source_info": "Bybit 官方 Token Splash 活动大厅",
       "source_url": "https://www.bybit.com/en/trade/spot/token-splash",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 200,
       "risk_warning": "多号风控极严：同 IP、同设备指纹或链上内部互转归集资金会直接触发女巫风控取消奖励资格；新币开盘剧烈波动，建议快进快出控制磨损。",
@@ -2163,7 +2163,7 @@
       "canonical_url": "https://wise.com",
       "source_info": "Wise 官方网站及邀请计划条款",
       "source_url": "https://wise.com/",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 200,
       "risk_warning": "同币种转账（不涉及换汇）通常不适用换汇免单券；Wise 对频繁快进快出、加密货币交易所关联入账风控较严，请保持合规自用。",
@@ -2193,7 +2193,7 @@
       "canonical_url": "https://redotpay.com/card",
       "source_info": "RedotPay 官方网站",
       "source_url": "https://www.redotpay.com/card",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "已核实",
       "http_status": 403,
       "risk_warning": "典型“倒贴反撸”提醒：注册送的 $5 不可提现且 30 天过期，而开虚拟卡需花 $8–$10，且每笔交易有 1% 交易费 + 非本币 1.2% 换汇费（合计约 2.2% 损耗），仅适合刚需需要稳定海外 U 卡的用户，纯薅羊毛党请跳过！",
@@ -2223,7 +2223,7 @@
       "canonical_url": "https://hyperliquid.xyz",
       "source_info": "Hyperliquid 官方文档及 2026年11月链上追踪报告",
       "source_url": "https://airdrops.io/blog/best-crypto-airdrops/",
-      "last_verified_at": "2027-01-01 23:27 UTC",
+      "last_verified_at": "2027-01-02 05:11 UTC",
       "verification_status": "待核实",
       "http_status": 200,
       "risk_warning": "【待核实提示】虽然 38.888% 代币池真实存在，但官方从未承诺固定比例的刷量返币！合约杠杆交易伴随爆仓归零风险，严禁纯为博空投刷手续费。",
@@ -2235,6 +2235,18 @@
     }
   ],
   "scan_logs": [
+    {
+      "id": 139,
+      "started_at": "2027-01-02 05:11 UTC",
+      "finished_at": "2027-01-02 05:11 UTC",
+      "trigger_mode": "github_actions_2h_cron",
+      "sources_checked": 20,
+      "urls_verified": 20,
+      "new_deals_found": 0,
+      "duplicates_skipped": 0,
+      "expired_archived": 0,
+      "notes": "巡检完成：20 个信源已检查，20 条活动链接已验活，新增 0 条线索，拦截重复 0 条，归档过期 0 条。"
+    },
     {
       "id": 138,
       "started_at": "2027-01-01 23:27 UTC",
@@ -2366,18 +2378,6 @@
       "duplicates_skipped": 0,
       "expired_archived": 0,
       "notes": "巡检完成：20 个信源已检查，24 条活动链接已验活，新增 0 条线索，拦截重复 0 条，归档过期 0 条。"
-    },
-    {
-      "id": 127,
-      "started_at": "2026-12-29 17:45 UTC",
-      "finished_at": "2026-12-29 17:45 UTC",
-      "trigger_mode": "github_actions_2h_cron",
-      "sources_checked": 20,
-      "urls_verified": 24,
-      "new_deals_found": 0,
-      "duplicates_skipped": 0,
-      "expired_archived": 0,
-      "notes": "巡检完成：20 个信源已检查，24 条活动链接已验活，新增 0 条线索，拦截重复 0 条，归档过期 0 条。"
     }
   ],
   "monitored_sources": [
@@ -2388,7 +2388,7 @@
       "feed_type": "rss",
       "url": "https://openai.com/news/rss.xml",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     },
     {
@@ -2398,7 +2398,7 @@
       "feed_type": "web",
       "url": "https://gemini.google/students/",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     },
     {
@@ -2408,7 +2408,7 @@
       "feed_type": "web",
       "url": "https://education.github.com/pack",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     },
     {
@@ -2418,7 +2418,7 @@
       "feed_type": "web",
       "url": "https://suno.com/pricing",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     },
     {
@@ -2428,7 +2428,7 @@
       "feed_type": "rss",
       "url": "https://blog.cloudflare.com/rss/",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     },
     {
@@ -2438,7 +2438,7 @@
       "feed_type": "web",
       "url": "https://www.oracle.com/cloud/free/",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     },
     {
@@ -2448,7 +2448,7 @@
       "feed_type": "web",
       "url": "https://docs.cloud.google.com/free/docs/free-cloud-features",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     },
     {
@@ -2458,7 +2458,7 @@
       "feed_type": "web",
       "url": "https://aws.amazon.com/free/",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     },
     {
@@ -2468,7 +2468,7 @@
       "feed_type": "hn_json",
       "url": "https://hn.algolia.com/api/v1/search_by_date?query=%22free+tier%22+OR+%22free+credits%22&tags=story&hitsPerPage=15",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     },
     {
@@ -2478,7 +2478,7 @@
       "feed_type": "hn_json",
       "url": "https://hn.algolia.com/api/v1/search_by_date?query=%22Black+Friday%22+deal+2026&tags=story&hitsPerPage=15",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     },
     {
@@ -2488,7 +2488,7 @@
       "feed_type": "web",
       "url": "https://www.binance.com/en/launchpool",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 202"
     },
     {
@@ -2498,7 +2498,7 @@
       "feed_type": "web",
       "url": "https://www.bybit.com/en/trade/spot/token-splash",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     },
     {
@@ -2508,7 +2508,7 @@
       "feed_type": "web",
       "url": "https://www.bybit.com/en/cards/",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     },
     {
@@ -2518,7 +2518,7 @@
       "feed_type": "web",
       "url": "https://www.ether.fi/cashback",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 429"
     },
     {
@@ -2528,7 +2528,7 @@
       "feed_type": "web",
       "url": "https://www.redotpay.com/card",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 403"
     },
     {
@@ -2538,7 +2538,7 @@
       "feed_type": "web",
       "url": "https://www.schwab.com/referral",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     },
     {
@@ -2548,7 +2548,7 @@
       "feed_type": "web",
       "url": "https://www.interactivebrokers.com/en/trading/referral-member-to-member.php",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     },
     {
@@ -2558,7 +2558,7 @@
       "feed_type": "web",
       "url": "https://www.revolut.com/revolut-maycampaign-sziget-cash-reward/",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 403"
     },
     {
@@ -2568,7 +2568,7 @@
       "feed_type": "web",
       "url": "https://www.blackmagicdesign.com/event/davinci-resolve-special",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     },
     {
@@ -2578,7 +2578,7 @@
       "feed_type": "web",
       "url": "https://proton.me/black-friday",
       "enabled": 1,
-      "last_checked_at": "2027-01-01 23:27 UTC",
+      "last_checked_at": "2027-01-02 05:11 UTC",
       "last_status": "HTTP 200"
     }
   ]
